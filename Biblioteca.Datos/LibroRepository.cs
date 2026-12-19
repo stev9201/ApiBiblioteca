@@ -7,7 +7,7 @@ using Dapper;
 
 namespace Biblioteca.Datos
 {
-    class LibroRepository : ILibroRepository
+    public class LibroRepository : ILibroRepository
     {
         public List<Libro> ObtenerLibros()
         {

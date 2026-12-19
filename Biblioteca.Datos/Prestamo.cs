@@ -16,6 +16,7 @@ namespace Biblioteca.Datos  // 1 creamos los modelos
 
         public DateTime Fecha_Prestamo { get; set; }
 
+        public DateTime? Fecha_Devolucion { get; set; }   // 9). Se implementa esta nueva columna para la logica de negocio, el ? en el tipo de dato significa que una fecha que puede tener un valor o puede ser null.
 
     }
 }

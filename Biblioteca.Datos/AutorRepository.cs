@@ -45,7 +45,7 @@ namespace Biblioteca.Datos
             Conexion conexion = new Conexion();  // Instanciamos la conexion
             var connection = conexion.AbrirConexion(); // Abrimos la conexion
 
-            string query = "INSERT INTO Autor (Id_Autor, NombreAutor, Nacionalidad) VALUES (@Id_Autor, @NombreAutor, @Nacionalidad)"; // Se crea la consulta sql la cual inserta un nuevo Autor
+            string query = "INSERT INTO Autor (Nombre_Autor, Nacionalidad) VALUES (@Nombre_Autor, @Nacionalidad)"; // Se crea la consulta sql la cual inserta un nuevo Autor
 
             connection.Execute (query, autor); // Ejecuta el insert usando los datos que contiene el objeto autor, Guardar una consulta INSERT en la variable query.
 
@@ -58,7 +58,7 @@ namespace Biblioteca.Datos
             Conexion conexion = new Conexion(); // Se instancia la conexion
             var connection = conexion.AbrirConexion(); // Abrir la conexion
 
-            string query = "UPDATE Autor SET Id_Autor = @Id_Autor, Nombre_Autor = @Nombre_Autor, Nacionalidad = Nacionalidad WHERE Id_Autor = @Id_Autor "; // Creamos la consulta slq
+            string query = "UPDATE Autor SET Nombre_Autor = @Nombre_Autor, Nacionalidad = @Nacionalidad WHERE Id_Autor = @Id_Autor "; // Creamos la consulta slq
 
             connection.Execute(query, autor); // Ejecutamos la consulta
 

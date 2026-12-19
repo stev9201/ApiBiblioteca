@@ -12,7 +12,7 @@ namespace Biblioteca.Datos
     public class Conexion
     {
 
-        private SqlConnection conexion = new SqlConnection("STEEVEN\\MSSQLSERVER01; Database=Biblioteca; Inntegrated Security=True"); // 2 creamos e instanciamos la conexion
+        private SqlConnection conexion = new SqlConnection("Server=localhost\\MSSQLSERVER01;Database=Biblioteca;Integrated Security=True"); // 2 creamos e instanciamos la conexion
 
 
         public SqlConnection AbrirConexion() // 3 cramos el metodo para abrir la conexion

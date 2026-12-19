@@ -21,6 +21,7 @@ namespace Biblioteca.Negocio
         public void EditarAutor(Autor autor)
         {
             _repo.ActualizarAutor(autor);
+
         }
 
         public void EliminarAutor(int id)
